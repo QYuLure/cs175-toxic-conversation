@@ -1,0 +1,51 @@
+Validation-only qualitative notes — main two-message baseline
+
+These are illustrative cases selected by extreme scores within each prediction
+outcome, not a random sample or a comprehensive human annotation study. Scores are
+uncalibrated, close to 0.5, and should not be described as confident risk estimates.
+The corresponding complete input prefixes are in review_examples_threshold_0_5.json.
+No future message text was used in this inspection.
+
+False positive, conversation 520185744.14449.14449, score 0.525 (threshold 0.5):
+The opening criticizes editing etiquette, alleged agendas and condescending wording.
+This is a dispute, but its recorded continuation has no annotated personal attack.
+The model can conflate disagreement or accusatory language with later escalation.
+
+False negative, conversation 55327610.736.736, score 0.465:
+An initially courteous exchange asks for an administrative update and includes
+thanks/apologies. The reply explains ongoing work. Despite this civil-looking
+opening, the conversation label indicates an attack later in the recorded thread.
+Surface politeness is not sufficient to rule out later escalation.
+
+False negative, conversation 280446114.31110.30927, score 0.465:
+The opening discusses a potentially controversial article rename and expresses
+willingness to accept an alternative title. The model misses the later attack label.
+A constructive-looking opening can be followed by escalation beyond the visible input.
+
+True positive, conversation 107404932.1360.1360, score 0.530:
+The opening disputes deleted content and stresses that sources already support it;
+the reply asks for citations. The classifier predicts an attack and matches the
+recorded continuation label. One correct example does not identify a causal mechanism.
+
+True negative, conversation 599501423.15498.15498, score 0.468:
+A polite request seeks input on a citation-fixing bot, and the respondent offers help.
+The predicted negative label agrees with the recorded continuation label.
+
+Feature inspection:
+Positive coefficients include 'edit', 'you', 'your', and 'stop'; negative coefficients
+include 'i think', 'thanks', and 'maybe'. These are associations learned under this
+split, not universal signs or causal drivers of hostility. Punctuation and markup
+also receive large weights, suggesting possible formatting artifacts to investigate.
+
+Operating-point failure:
+At the selected threshold 0.46, all 617 validation examples are predicted positive.
+There are 311 false alerts, 306 true positives, and no negative predictions. Thus
+there are no false-negative or true-negative cases at that threshold. Reporting
+only F1=0.6631 would obscure this behavior; it exactly matches always-positive F1.
+At 0.5, there are 82 false positives and 187 false negatives, making both kinds of
+error available for inspection. This fixed-threshold view is diagnostic and does
+not replace the predeclared F1 selection result.
+
+Next review: annotate a broader validation sample, distinguish topic disagreement
+from attacks, inspect truncation/order effects, and test whether BERT improves
+ranking. Preserve the test set for the final frozen evaluation.
