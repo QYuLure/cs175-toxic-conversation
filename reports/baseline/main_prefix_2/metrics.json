@@ -1,0 +1,111 @@
+{
+  "experiment": "main_prefix_2",
+  "prefix_length": 2,
+  "seed": 175,
+  "train_count": 2846,
+  "validation_count": 617,
+  "vocabulary_size": 50000,
+  "selected_C": 0.1,
+  "threshold": 0.46,
+  "selection": "C: maximum validation ROC-AUC (ties: smaller C); threshold: maximum validation F1 on 0.05..0.95 step 0.01 (ties: closest to 0.5 then higher).",
+  "text_policy": "Full preprocessed prefix; no BERT token truncation yet. Provisional baseline.",
+  "validation_selected_threshold": {
+    "accuracy": 0.4959481361426256,
+    "precision": 0.4959481361426256,
+    "recall": 1.0,
+    "f1": 0.6630552546045504,
+    "roc_auc": 0.5898640270684908,
+    "confusion_matrix": [
+      [
+        0,
+        311
+      ],
+      [
+        0,
+        306
+      ]
+    ],
+    "predicted_positive": 617
+  },
+  "validation_threshold_0_5": {
+    "accuracy": 0.5640194489465153,
+    "precision": 0.5920398009950248,
+    "recall": 0.3888888888888889,
+    "f1": 0.46942800788954636,
+    "roc_auc": 0.5898640270684908,
+    "confusion_matrix": [
+      [
+        229,
+        82
+      ],
+      [
+        187,
+        119
+      ]
+    ],
+    "predicted_positive": 201
+  },
+  "always_positive": {
+    "accuracy": 0.4959481361426256,
+    "precision": 0.4959481361426256,
+    "recall": 1.0,
+    "f1": 0.6630552546045504,
+    "roc_auc": 0.5,
+    "confusion_matrix": [
+      [
+        0,
+        311
+      ],
+      [
+        0,
+        306
+      ]
+    ],
+    "predicted_positive": 617
+  },
+  "training_majority": {
+    "accuracy": 0.5040518638573744,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5,
+    "confusion_matrix": [
+      [
+        311,
+        0
+      ],
+      [
+        306,
+        0
+      ]
+    ],
+    "predicted_positive": 0
+  },
+  "C_search": [
+    {
+      "C": 0.1,
+      "validation_roc_auc": 0.5898640270684908,
+      "iterations": 5
+    },
+    {
+      "C": 1.0,
+      "validation_roc_auc": 0.5790093100477061,
+      "iterations": 9
+    },
+    {
+      "C": 10.0,
+      "validation_roc_auc": 0.5566799066893638,
+      "iterations": 17
+    },
+    {
+      "C": 100.0,
+      "validation_roc_auc": 0.5467288737574344,
+      "iterations": 19
+    }
+  ],
+  "input_sha256": {
+    "train.jsonl": "db5343087b54b1c5a4e8351e16ebaf7dcf65f284daea94316375d12c7435fb0e",
+    "val.jsonl": "5b37b990fdfcd5e1e0ca815c52f59a3b197a37f50af8ca8ad34aeb585bc69691"
+  },
+  "test_evaluated": false
+}
