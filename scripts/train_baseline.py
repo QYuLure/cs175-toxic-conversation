@@ -103,7 +103,7 @@ def plot_results(folder, y, probabilities, threshold, scores):
     plt.close(fig)
 
 
-def train_experiment(data_dir, output, models, name, k, seed):
+def train_experiment(data_dir, output, models, name, k, seed, text_policy='Full preprocessed prefix; no BERT token truncation yet. Provisional baseline.'):
     folder = output/name
     folder.mkdir(parents=True, exist_ok=True)
     paths = [data_dir/'train.jsonl', data_dir/'val.jsonl']
@@ -137,7 +137,7 @@ def train_experiment(data_dir, output, models, name, k, seed):
               'train_count':len(train), 'validation_count':len(val),
               'vocabulary_size':len(vec.vocabulary_), 'selected_C':c, 'threshold':threshold,
               'selection':'C: maximum validation ROC-AUC (ties: smaller C); threshold: maximum validation F1 on 0.05..0.95 step 0.01 (ties: closest to 0.5 then higher).',
-              'text_policy':'Full preprocessed prefix; no BERT token truncation yet. Provisional baseline.',
+              'text_policy':text_policy,
               'validation_selected_threshold':metrics(yval, probabilities, threshold),
               'validation_threshold_0_5':metrics(yval, probabilities, .5),
               'always_positive':metrics(yval,np.ones(len(yval)),.5),
@@ -195,6 +195,7 @@ def main():
     parser.add_argument('--output-dir',type=Path,default=ROOT/'reports/baseline')
     parser.add_argument('--model-dir',type=Path,default=ROOT/'models')
     parser.add_argument('--seed',type=int,default=175)
+    parser.add_argument('--text-policy',default='Full preprocessed prefix; no BERT token truncation yet. Provisional baseline.')
     args=parser.parse_args()
     runs=[('main_prefix_2',args.data_dir/'prefix_2',2)]+[(f'common_prefix_{k}',args.data_dir/'common'/f'prefix_{k}',k) for k in (2,3,4)]
     # Common-prefix comparison uses identical training and validation memberships.
@@ -202,7 +203,7 @@ def main():
         memberships=[{r['conversation_id']:r['label'] for r in read_rows(args.data_dir/'common'/f'prefix_{k}'/f'{split}.jsonl')} for k in (2,3,4)]
         if not memberships[0]==memberships[1]==memberships[2]:
             raise ValueError('Common-subset memberships or labels differ')
-    results=[train_experiment(path,args.output_dir,args.model_dir,name,k,args.seed) for name,path,k in runs]
+    results=[train_experiment(path,args.output_dir,args.model_dir,name,k,args.seed,args.text_policy) for name,path,k in runs]
     versions={p:importlib.metadata.version(p) for p in ('scikit-learn','numpy','scipy','matplotlib','joblib')}
     (args.output_dir/'run_manifest.json').write_text(json.dumps({'python':platform.python_version(), 'packages':versions,
         'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),

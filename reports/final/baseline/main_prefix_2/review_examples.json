@@ -1,0 +1,50 @@
+[
+  {
+    "conversation_id": "427518180.34356.34356",
+    "label": 0,
+    "probability": 0.52928558242297,
+    "prediction": 1,
+    "outcome": "FP",
+    "text": "[SPEAKER_1] Several attempts have been made to remove this. They have been incorrectly identified as removing a blog. No attempt at discussion has yet been made. So I would welcome anyone to actually discuss the material in question.\n[TURN]\n[SPEAKER_2] First, you are the one wishing to add contentious material, so it's up to you to get consensus, not everyone else to justify to you why your edits are incorrect. Second, you're engaging in an edit war against all consensus. You've reverted this five times with no discussion until now, so complaining about a lack of discussion at"
+  },
+  {
+    "conversation_id": "421517004.1713.1713",
+    "label": 0,
+    "probability": 0.5225955650484285,
+    "prediction": 1,
+    "outcome": "FP",
+    "text": "[SPEAKER_1] I've reverted your disruptive edits to [LINK]. Feel free to use the talk page to discuss your propose edits. Your changes and addition of maintenance tags tells me that you have a fundamental misunderstanding as to how we edit Wikipedia and use tags. I would like to be given the opportunity to correct your misunderstanding on the article talk page, so please feel free to discuss your proposed changes on that page.\n[TURN]\n[SPEAKER_2] The tags were fine and actually helpful for your quest to save the article from deletion. Removing them does not solves any problem. Take"
+  },
+  {
+    "conversation_id": "300606646.36798.36798",
+    "label": 0,
+    "probability": 0.5207925752588835,
+    "prediction": 1,
+    "outcome": "FP",
+    "text": "[SPEAKER_1] There seems to be some misunderstanding of the definition of Consensus. Consensus is a general agreement, a unanimity of agreement. It is NOT a vote. Consensus can also change. From what I can see here there are at least 4 editors that feel it should be included. There are roughly the same that do not want it included. Reasons to not include have been stated: Undue Weight. However, in comparison to other issues included in the section this fails. BLP issues. No specific BLP issue has been stated so I don't see the issue. Not Notable. This is simply inc"
+  },
+  {
+    "conversation_id": "151390001.150819.150819",
+    "label": 1,
+    "probability": 0.5349492182293176,
+    "prediction": 1,
+    "outcome": "TP",
+    "text": "[SPEAKER_1] People are readding the POV word terrorist (disallowed by wikipedia, as I've outlined above) with the description \"per talk\" or \"see talk\" - despite the fact these editors have not contributed to the talk page at all! I have repeatedly described how and why, according to wikipedia, IT DOES NOT MATTER how many people say a group/event is terrorist: its against wikipedia policy to use the word in the narrative voice at all. The only responses have been citations of people who describe these attacks as terrorist - completely ignoring the very valid point I've made. Yet"
+  },
+  {
+    "conversation_id": "461877034.54731.54731",
+    "label": 1,
+    "probability": 0.53424540197626,
+    "prediction": 1,
+    "outcome": "TP",
+    "text": "[SPEAKER_1] I've made all my reasons very clear in the history, namely that saying there are types of claims is WP:obscure and says WP:nothing at all. Noone has brought forth any reason why they should be removed, so I consider the deletion of information without cause to be destructiuve, and as such my edit should be correct until prooven false, because it is clearly prooven correct. My expertise is not in what the Palestininas claim the reason is why this is their land, so I won't put back what was said my another,"
+  },
+  {
+    "conversation_id": "150622347.92828.92828",
+    "label": 1,
+    "probability": 0.5273211537265905,
+    "prediction": 1,
+    "outcome": "TP",
+    "text": "[SPEAKER_1] Your opinion is duly noted, but carries little weight as an anonymous contributor. Also, please sign your posts with ~~~~ to make your posts known.\n[TURN]\n[SPEAKER_2] Bull. Him being anonymous is no less credible than you being signed. The name \"Justinm1978\" has no more weight than no signature at all. You're just another John Doe typing you're ideas just like anyone else. Actually, the first poster's anonymous contribution makes more sense internally, and is more compelling because of the points it makes, than anything I've ever"
+  }
+]

@@ -1,0 +1,7 @@
+.git
+.venv
+models
+data
+deliverables
+tmp
+archive

@@ -1,0 +1,14 @@
+{
+  "removed_temporary_artifacts": [
+    "models/enhanced/bert_seed_176_resume.pt",
+    "models/enhanced/bert_seed_177_resume.pt",
+    "models/enhanced/bert_seed_175_resume.pt",
+    "models/final/bert_seed_175_lr_2e-05_smoke",
+    "reports/final/bert_seed_175_lr_2e-05_smoke",
+    "tmp",
+    "scripts/__pycache__",
+    "tests/__pycache__",
+    "models/current_toxicity/.cache"
+  ],
+  "preserved": "All completed full model weights, evaluations, user progress documents and executed source snapshot"
+}

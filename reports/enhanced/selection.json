@@ -1,0 +1,86 @@
+{
+  "frozen_at_utc": "2026-12-04T23:14:35.693972+00:00",
+  "runs": [
+    "bert_seed_175",
+    "bert_seed_176",
+    "bert_seed_177"
+  ],
+  "primary": "arithmetic mean of all three BERT seeds; no selection by test result",
+  "threshold": 0.19,
+  "deployment_threshold": 0.4700000000000001,
+  "validation_selected_threshold": {
+    "accuracy": 0.5299837925445705,
+    "precision": 0.513840830449827,
+    "recall": 0.9705882352941176,
+    "f1": 0.6719457013574661,
+    "roc_auc": 0.624077926990732,
+    "confusion_matrix": [
+      [
+        30,
+        281
+      ],
+      [
+        9,
+        297
+      ]
+    ],
+    "predicted_positive": 578
+  },
+  "validation_deployment_threshold": {
+    "accuracy": 0.6045380875202593,
+    "precision": 0.6,
+    "recall": 0.6078431372549019,
+    "f1": 0.6038961038961039,
+    "roc_auc": 0.624077926990732,
+    "confusion_matrix": [
+      [
+        187,
+        124
+      ],
+      [
+        120,
+        186
+      ]
+    ],
+    "predicted_positive": 310
+  },
+  "validation_threshold_0_5": {
+    "accuracy": 0.5915721231766613,
+    "precision": 0.5964285714285714,
+    "recall": 0.545751633986928,
+    "f1": 0.5699658703071673,
+    "roc_auc": 0.624077926990732,
+    "confusion_matrix": [
+      [
+        198,
+        113
+      ],
+      [
+        139,
+        167
+      ]
+    ],
+    "predicted_positive": 280
+  },
+  "input_policy": "turn-balanced, at most 256 WordPieces including special tokens",
+  "max_tokens": 256,
+  "evaluation_status": "Retrospective follow-up on the original test cohort, already inspected during v1; not a new untouched evaluation.",
+  "artifact_sha256": {
+    "models/enhanced/bert_seed_175/model.safetensors": "bd32d128e34dcb61c76ad14a5e4c2a2bc670f8e800c412a7a96fddbf3a584c99",
+    "models/enhanced/bert_seed_175/tokenizer_config.json": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516",
+    "models/enhanced/bert_seed_175/config.json": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c",
+    "models/enhanced/bert_seed_175/tokenizer.json": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2",
+    "models/enhanced/bert_seed_176/model.safetensors": "b45947fb5a2e7487d55f9583127471932ecfa407a6f1b0e193f60547e45364c3",
+    "models/enhanced/bert_seed_176/tokenizer_config.json": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516",
+    "models/enhanced/bert_seed_176/config.json": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c",
+    "models/enhanced/bert_seed_176/tokenizer.json": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2",
+    "models/enhanced/bert_seed_177/model.safetensors": "602c23339158e67f94bba57f0154c0c2c2c8ab15da945de2aff0185284b5fbd6",
+    "models/enhanced/bert_seed_177/tokenizer_config.json": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516",
+    "models/enhanced/bert_seed_177/config.json": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c",
+    "models/enhanced/bert_seed_177/tokenizer.json": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2",
+    "models/enhanced/baseline.joblib": "f641d991f8a4e3142da78510f33ea97187116ce555a51a2f89910f28b5c7e283",
+    "reports/enhanced/input_policy.json": "f16ad96a4ad05bea77e34efd0773430eed5b103c10bc878493ff0ebe02848e04",
+    "scripts/enhanced_policy.py": "a440efc493470ae86b69588818a5a1ba0db38229374ef5375b14324e4643b44b",
+    "scripts/train_enhanced.py": "6da25220025f759c4f222a836ce5ca246b5a5e545048ec28b76fb3052e2bfed0"
+  }
+}

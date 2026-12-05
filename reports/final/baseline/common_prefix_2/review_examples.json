@@ -1,0 +1,50 @@
+[
+  {
+    "conversation_id": "427518180.34356.34356",
+    "label": 0,
+    "probability": 0.5376557601031371,
+    "prediction": 1,
+    "outcome": "FP",
+    "text": "[SPEAKER_1] Several attempts have been made to remove this. They have been incorrectly identified as removing a blog. No attempt at discussion has yet been made. So I would welcome anyone to actually discuss the material in question.\n[TURN]\n[SPEAKER_2] First, you are the one wishing to add contentious material, so it's up to you to get consensus, not everyone else to justify to you why your edits are incorrect. Second, you're engaging in an edit war against all consensus. You've reverted this five times with no discussion until now, so complaining about a lack of discussion at"
+  },
+  {
+    "conversation_id": "740184846.112053.112053",
+    "label": 0,
+    "probability": 0.5253738777002401,
+    "prediction": 1,
+    "outcome": "FP",
+    "text": "[SPEAKER_1] The added section about the supposed \"review\" by Patrick Parkinson was massively misleading. It wasn't a \"review\" in any official capacity: it was a far-right, outspokenly homophobic and transphobic academic (over many years), with longstanding ties to the Australian Christian Lobby, reading something that he didn't like and having a chat to The Australian. At best it warranted a sentence in with the other \"critics\", and it's no more significant than any of the other thirty conservative commentators The Australian has drawn out in their campaign against Safe Schools. Y'"
+  },
+  {
+    "conversation_id": "232204724.40835.40835",
+    "label": 0,
+    "probability": 0.5237913841761894,
+    "prediction": 1,
+    "outcome": "FP",
+    "text": "[SPEAKER_1] I have completely protected the article and urge those engaged in gaming the system by going up to the 3rr limit on edit warring without discussion that this is not good behaviour: it will lead to consequences if it is shown again. I completely protected the article as a preventative measure to try to minimize disruption and to ensure discussion takes place here without any editor getting a block for edit-warring.\n[TURN]\n[SPEAKER_2] In agreement."
+  },
+  {
+    "conversation_id": "461877034.54731.54731",
+    "label": 1,
+    "probability": 0.5411734395156909,
+    "prediction": 1,
+    "outcome": "TP",
+    "text": "[SPEAKER_1] I've made all my reasons very clear in the history, namely that saying there are types of claims is WP:obscure and says WP:nothing at all. Noone has brought forth any reason why they should be removed, so I consider the deletion of information without cause to be destructiuve, and as such my edit should be correct until prooven false, because it is clearly prooven correct. My expertise is not in what the Palestininas claim the reason is why this is their land, so I won't put back what was said my another,"
+  },
+  {
+    "conversation_id": "151390001.150819.150819",
+    "label": 1,
+    "probability": 0.5402457514075288,
+    "prediction": 1,
+    "outcome": "TP",
+    "text": "[SPEAKER_1] People are readding the POV word terrorist (disallowed by wikipedia, as I've outlined above) with the description \"per talk\" or \"see talk\" - despite the fact these editors have not contributed to the talk page at all! I have repeatedly described how and why, according to wikipedia, IT DOES NOT MATTER how many people say a group/event is terrorist: its against wikipedia policy to use the word in the narrative voice at all. The only responses have been citations of people who describe these attacks as terrorist - completely ignoring the very valid point I've made. Yet"
+  },
+  {
+    "conversation_id": "150622347.92828.92828",
+    "label": 1,
+    "probability": 0.534677762046271,
+    "prediction": 1,
+    "outcome": "TP",
+    "text": "[SPEAKER_1] Your opinion is duly noted, but carries little weight as an anonymous contributor. Also, please sign your posts with ~~~~ to make your posts known.\n[TURN]\n[SPEAKER_2] Bull. Him being anonymous is no less credible than you being signed. The name \"Justinm1978\" has no more weight than no signature at all. You're just another John Doe typing you're ideas just like anyone else. Actually, the first poster's anonymous contribution makes more sense internally, and is more compelling because of the points it makes, than anything I've ever"
+  }
+]

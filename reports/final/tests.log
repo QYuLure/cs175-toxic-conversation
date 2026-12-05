@@ -1,0 +1,23 @@
+test_metrics_known_confusion (test_baseline.BaselineTests.test_metrics_known_confusion) ... ok
+test_saved_pipeline_has_no_validation_vocabulary_or_id_features (test_baseline.BaselineTests.test_saved_pipeline_has_no_validation_vocabulary_or_id_features) ... fixture: C=0.1, threshold=0.50, F1=1.0000, AUC=1.0000
+ok
+test_threshold_tie_prefers_point_five (test_baseline.BaselineTests.test_threshold_tie_prefers_point_five) ... ok
+test_cycle_rejected (test_preprocess.PreprocessingTests.test_cycle_rejected) ... ok
+test_deterministic_split_and_all_partitions (test_preprocess.PreprocessingTests.test_deterministic_split_and_all_partitions) ... ok
+test_external_and_self_parent (test_preprocess.PreprocessingTests.test_external_and_self_parent) ... ok
+test_future_attack_only_is_target (test_preprocess.PreprocessingTests.test_future_attack_only_is_target) ... ok
+test_no_continuation_and_negative (test_preprocess.PreprocessingTests.test_no_continuation_and_negative) ... ok
+test_preserve_negation_punctuation (test_preprocess.PreprocessingTests.test_preserve_negation_punctuation) ... ok
+test_reply_order_overrides_inverted_timestamp (test_preprocess.PreprocessingTests.test_reply_order_overrides_inverted_timestamp) ... ok
+test_transitive_leakage_groups (test_preprocess.PreprocessingTests.test_transitive_leakage_groups) ... ok
+test_cross_origin_and_missing_route (test_prototype.HTTPTests.test_cross_origin_and_missing_route) ... ok
+test_predict_and_validation (test_prototype.HTTPTests.test_predict_and_validation) ... ok
+test_bad_input (test_prototype.InputTests.test_bad_input) ... ok
+test_local_speakers_and_links (test_prototype.InputTests.test_local_speakers_and_links) ... ok
+test_token_policy_and_memberships (test_prototype.InputTests.test_token_policy_and_memberships) ... [transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (2400 > 512). Running this sequence through the model will result in indexing errors
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 6.635s
+
+OK

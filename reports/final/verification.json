@@ -1,0 +1,10 @@
+{
+  "frozen_artifact_hashes_verified": 30,
+  "main_prediction_rows": 604,
+  "seed_runs": 3,
+  "saved_metrics_recomputed_from_predictions": true,
+  "automated_tests_passed": 16,
+  "pdf_pages_visually_reviewed": 8,
+  "browser_live_prediction_verified": true,
+  "browser_error_example_verified": true
+}

@@ -1,0 +1,124 @@
+{
+  "asset": "cs175-models-v2.zip",
+  "release": "models-v2",
+  "repository": "QYuLure/cs175-toxic-conversation",
+  "files": [
+    {
+      "path": "models/bert_tokenizer/source.json",
+      "bytes": 98,
+      "sha256": "05ba4ffcbc5407d3c3f81418b4cc328a311af9f3675feb90ff63dbd1cce46e6b"
+    },
+    {
+      "path": "models/bert_tokenizer/tokenizer.json",
+      "bytes": 711396,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    {
+      "path": "models/bert_tokenizer/tokenizer_config.json",
+      "bytes": 351,
+      "sha256": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd"
+    },
+    {
+      "path": "models/current_toxicity/README.md",
+      "bytes": 11141,
+      "sha256": "e209e453eb09581e0651cf4d923019fa5acb4f2d4a555a32c87aeb816f4e4239"
+    },
+    {
+      "path": "models/current_toxicity/config.json",
+      "bytes": 811,
+      "sha256": "a45f41c1f62793e4d6468d85c40e06f1e59343c7910600c60d465b74dbb3ccfb"
+    },
+    {
+      "path": "models/current_toxicity/model.safetensors",
+      "bytes": 437975136,
+      "sha256": "2c272885d24138df70bff1b3cd944a999bd6b41dad33209730aa8ba074f6ad09"
+    },
+    {
+      "path": "models/current_toxicity/source.json",
+      "bytes": 194,
+      "sha256": "29667852639d10a77f3acd7a8f6356152d46ddd52b66f6d01b9e1bb3aaaf720f"
+    },
+    {
+      "path": "models/current_toxicity/special_tokens_map.json",
+      "bytes": 112,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+    },
+    {
+      "path": "models/current_toxicity/tokenizer_config.json",
+      "bytes": 174,
+      "sha256": "8823984edea41294b27aac79047c15d33909ac913ecdbcbd30e139326226d29a"
+    },
+    {
+      "path": "models/current_toxicity/vocab.txt",
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    {
+      "path": "models/enhanced/baseline.joblib",
+      "bytes": 2067240,
+      "sha256": "f641d991f8a4e3142da78510f33ea97187116ce555a51a2f89910f28b5c7e283"
+    },
+    {
+      "path": "models/enhanced/bert_seed_175/config.json",
+      "bytes": 815,
+      "sha256": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c"
+    },
+    {
+      "path": "models/enhanced/bert_seed_175/model.safetensors",
+      "bytes": 437958624,
+      "sha256": "bd32d128e34dcb61c76ad14a5e4c2a2bc670f8e800c412a7a96fddbf3a584c99"
+    },
+    {
+      "path": "models/enhanced/bert_seed_175/tokenizer.json",
+      "bytes": 711551,
+      "sha256": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2"
+    },
+    {
+      "path": "models/enhanced/bert_seed_175/tokenizer_config.json",
+      "bytes": 349,
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    },
+    {
+      "path": "models/enhanced/bert_seed_176/config.json",
+      "bytes": 815,
+      "sha256": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c"
+    },
+    {
+      "path": "models/enhanced/bert_seed_176/model.safetensors",
+      "bytes": 437958624,
+      "sha256": "b45947fb5a2e7487d55f9583127471932ecfa407a6f1b0e193f60547e45364c3"
+    },
+    {
+      "path": "models/enhanced/bert_seed_176/tokenizer.json",
+      "bytes": 711551,
+      "sha256": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2"
+    },
+    {
+      "path": "models/enhanced/bert_seed_176/tokenizer_config.json",
+      "bytes": 349,
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    },
+    {
+      "path": "models/enhanced/bert_seed_177/config.json",
+      "bytes": 815,
+      "sha256": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c"
+    },
+    {
+      "path": "models/enhanced/bert_seed_177/model.safetensors",
+      "bytes": 437958624,
+      "sha256": "602c23339158e67f94bba57f0154c0c2c2c8ab15da945de2aff0185284b5fbd6"
+    },
+    {
+      "path": "models/enhanced/bert_seed_177/tokenizer.json",
+      "bytes": 711551,
+      "sha256": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2"
+    },
+    {
+      "path": "models/enhanced/bert_seed_177/tokenizer_config.json",
+      "bytes": 349,
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    }
+  ],
+  "bytes": 1757015870,
+  "sha256": "1d0da53f61c1b27e019e856c3893c69366ed103a7a7670b1cb3b9f1d5f20e480"
+}

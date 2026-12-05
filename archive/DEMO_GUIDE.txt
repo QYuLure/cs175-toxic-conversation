@@ -1,0 +1,66 @@
+CONVERSATION FORECAST - DEMONSTRATION GUIDE
+CS 175 / Group 19
+
+START
+1. Open Terminal in the project folder.
+2. Run .venv/bin/python scripts/app.py
+   On this Mac, you can also double-click Start Prototype.command.
+3. Open http://127.0.0.1:8175 in a browser.
+4. Keep Terminal open while presenting. Stop with Control-C afterward.
+   If the port is already in use, the original server may still be running;
+   visit the URL, or run scripts/app.py --port 8176 and use that port.
+
+THREE-MINUTE DEMONSTRATION
+0:00-0:30 - Explain the task.
+  We forecast a later personal attack from the first two messages of an
+  attack-free English Wikipedia discussion. This is not present-message
+  toxicity classification. We do not provide future messages to the model.
+
+0:30-1:15 - Run an actual prediction.
+  Click Civil disagreement, then Forecast conversation. Show the loaded,
+  fine-tuned BERT score and the TF-IDF baseline on exactly the same input.
+  Explain the displayed decision thresholds and the binary alerts.
+  A civil example can still trigger an alert: validation-F1 selection can
+  prefer many positive predictions. Do not describe the score as a calibrated
+  probability, and do not promise that these illustrative examples have labels.
+
+1:15-1:45 - Demonstrate interactivity and preprocessing.
+  Change the second message or speaker, submit again, and show the updated
+  model outputs. Expand the retained-input section. Long inputs are truncated
+  to an original-character prefix within 128 BERT tokens, including special
+  tokens. Later parts of the two messages may be omitted. This constraint
+  enables full BERT-base fine-tuning on this 8GB Mac but loses context.
+
+1:45-2:30 - Show evidence, including failures.
+  Read the held-out evaluation table. Compare against Always positive.
+  Expand validation error examples and show a false alert and missed attack
+  at the baseline's fixed threshold of 0.50. These are selected extreme cases,
+  not a random or representative sample. The test plots and test examples
+  are available separately under reports/final/.
+
+2:30-3:00 - State the conclusion supported by the final report.
+  The prototype is a working end-to-end system: inputs, matching preprocessing,
+  saved trained models, live inference, and measured evaluation. Whether BERT
+  improves predictive quality is a separate experimental question; cite the
+  actual final results and their uncertainty, including a negative result.
+
+WHAT 'WORKING PROTOTYPE' MEANS HERE
+A simple operational system whose core AI component has actually been trained
+and can be demonstrated on new inputs. The GUI makes it easy to demonstrate;
+it is not a substitute for training, model loading, or real inference.
+
+LIMITATIONS TO UNDERSTAND
+- English, sampled Wikipedia talk-page conversations only.
+- The opening must be non-attacking; the app does not verify that assumption.
+- Model scores are not calibrated probabilities of real-world harm.
+- No identity, future text, or attack annotations are prediction features.
+- Labels concern only the observed continuation, not all future events.
+- The short token budget can omit the second message altogether.
+- An alert is an experimental model output, not a moderation recommendation.
+
+SUBMISSION REVIEW
+Review the generated final PDF, understand the code, and ensure the AI-use
+disclosure matches your actual process and the course's policy. The final
+report draft discloses Codex assistance with code, experiments, and writing.
+The previous progress report has not been rewritten. No files have been
+submitted to the course or pushed to GitHub automatically.

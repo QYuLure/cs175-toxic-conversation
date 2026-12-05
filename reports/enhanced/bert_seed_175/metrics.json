@@ -1,0 +1,108 @@
+{
+  "experiment": "bert_seed_175",
+  "seed": 175,
+  "selected_epoch": 2,
+  "learning_rate": 2e-05,
+  "max_epochs": 4,
+  "threshold": 0.25,
+  "deployment_threshold": 0.44000000000000006,
+  "deployment_threshold_rule": "maximum validation balanced accuracy; ties nearest 0.5 then higher",
+  "train_count": 2846,
+  "validation_count": 617,
+  "max_tokens": 256,
+  "input_policy": "turn-balanced original text",
+  "validation_selected_threshold": {
+    "accuracy": 0.5024311183144247,
+    "precision": 0.49917898193760263,
+    "recall": 0.9934640522875817,
+    "f1": 0.6644808743169399,
+    "roc_auc": 0.5999936952272871,
+    "confusion_matrix": [
+      [
+        6,
+        305
+      ],
+      [
+        2,
+        304
+      ]
+    ],
+    "predicted_positive": 609
+  },
+  "validation_threshold_0_5": {
+    "accuracy": 0.5591572123176661,
+    "precision": 0.5685483870967742,
+    "recall": 0.46078431372549017,
+    "f1": 0.5090252707581228,
+    "roc_auc": 0.5999936952272871,
+    "confusion_matrix": [
+      [
+        204,
+        107
+      ],
+      [
+        165,
+        141
+      ]
+    ],
+    "predicted_positive": 248
+  },
+  "validation_deployment_threshold": {
+    "accuracy": 0.5834683954619124,
+    "precision": 0.5718475073313783,
+    "recall": 0.6372549019607843,
+    "f1": 0.6027820710973725,
+    "roc_auc": 0.5999936952272871,
+    "confusion_matrix": [
+      [
+        165,
+        146
+      ],
+      [
+        111,
+        195
+      ]
+    ],
+    "predicted_positive": 341
+  },
+  "source": {
+    "model": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  "input_hashes": {
+    "train": "535431de9998dc72a01e70d4dbf9fe953661d285e7f01e9f6af60469c6ab819f",
+    "val": "6bbd66354273571cef5ba2d2fd9922fe0ff51068c0894a402a13b93a63a168e9"
+  },
+  "device": "mps",
+  "batch_size": 2,
+  "gradient_accumulation": 8,
+  "test_evaluated": false,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.7045222516639587,
+      "roc_auc": 0.5615608515646344,
+      "f1": 0.6697142857142857
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6719993225135856,
+      "roc_auc": 0.5999936952272871,
+      "f1": 0.6644808743169399
+    },
+    {
+      "epoch": 3,
+      "loss": 0.5674498575992846,
+      "roc_auc": 0.5875522770737448,
+      "f1": 0.6714628297362111
+    },
+    {
+      "epoch": 4,
+      "loss": 0.4273588072799162,
+      "roc_auc": 0.5925330475169703,
+      "f1": 0.6698113207547169
+    }
+  ],
+  "elapsed_seconds": 1692.4230675419094,
+  "completed": true
+}

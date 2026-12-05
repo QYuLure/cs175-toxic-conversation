@@ -1,0 +1,109 @@
+{
+  "asset": "cs175-models-v1.zip",
+  "release": "models-v2",
+  "repository": "QYuLure/cs175-toxic-conversation",
+  "files": [
+    {
+      "path": "models/final/baseline/common_prefix_2.joblib",
+      "bytes": 1232979,
+      "sha256": "1ddc0e533151ff9ad85216ffb8cc43f27e19f8d8e2791fcaf5106ea8e019dbb7"
+    },
+    {
+      "path": "models/final/baseline/common_prefix_3.joblib",
+      "bytes": 1302147,
+      "sha256": "8c44aa4845499e5ac9c8b48ddeae1672f1b6820f575bfe6e187690dbe125d75f"
+    },
+    {
+      "path": "models/final/baseline/common_prefix_4.joblib",
+      "bytes": 1320547,
+      "sha256": "00e48b11da86dffe4162f82914f78460ac49f2a707b334ec78a59da949824b14"
+    },
+    {
+      "path": "models/final/baseline/main_prefix_2.joblib",
+      "bytes": 1465971,
+      "sha256": "7db69dd82f3086af8bd02bdfe13528d5555ae4d20b53199261588a9b1cc733f4"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_1e-05/config.json",
+      "bytes": 815,
+      "sha256": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_1e-05/model.safetensors",
+      "bytes": 437958624,
+      "sha256": "3059ecd3df4421c2cc89714c41d16b3880de1404313ef01fff675159829d6478"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_1e-05/tokenizer.json",
+      "bytes": 711551,
+      "sha256": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_1e-05/tokenizer_config.json",
+      "bytes": 349,
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_2e-05/config.json",
+      "bytes": 815,
+      "sha256": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_2e-05/model.safetensors",
+      "bytes": 437958624,
+      "sha256": "2491ad638b02747c51ba6c651ffd0a5a93765c15721bf4715a58ccabb204c063"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_2e-05/tokenizer.json",
+      "bytes": 711551,
+      "sha256": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2"
+    },
+    {
+      "path": "models/final/bert_seed_175_lr_2e-05/tokenizer_config.json",
+      "bytes": 349,
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    },
+    {
+      "path": "models/final/bert_seed_176_lr_2e-05/config.json",
+      "bytes": 815,
+      "sha256": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c"
+    },
+    {
+      "path": "models/final/bert_seed_176_lr_2e-05/model.safetensors",
+      "bytes": 437958624,
+      "sha256": "b80f0d81e783dc27e476ccc5ce30d8eae3114027f31e1f2212b596c90fced213"
+    },
+    {
+      "path": "models/final/bert_seed_176_lr_2e-05/tokenizer.json",
+      "bytes": 711551,
+      "sha256": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2"
+    },
+    {
+      "path": "models/final/bert_seed_176_lr_2e-05/tokenizer_config.json",
+      "bytes": 349,
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    },
+    {
+      "path": "models/final/bert_seed_177_lr_2e-05/config.json",
+      "bytes": 815,
+      "sha256": "fc990b064e5ba2ce768f70712082e71eab71367bd9fb9aa0ad18f68d0d4c405c"
+    },
+    {
+      "path": "models/final/bert_seed_177_lr_2e-05/model.safetensors",
+      "bytes": 437958624,
+      "sha256": "ad4d011cf8f50fffa5b964c2e13ae088adba1b9cc44b54116631d81dbe30c442"
+    },
+    {
+      "path": "models/final/bert_seed_177_lr_2e-05/tokenizer.json",
+      "bytes": 711551,
+      "sha256": "f17212c38517cfedc9306b57eeffbaf58c4976fcb42e5a87b405f36a7b9a9eb2"
+    },
+    {
+      "path": "models/final/bert_seed_177_lr_2e-05/tokenizer_config.json",
+      "bytes": 349,
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    }
+  ],
+  "bytes": 1760010546,
+  "sha256": "e4ab49f06fa9666f4f5ce0759d35685e3e0951b447d3632ac09d88af75c7d98a"
+}

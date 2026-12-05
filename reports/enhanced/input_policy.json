@@ -1,0 +1,26 @@
+{
+  "max_tokens": 256,
+  "policy": "equal initial allocation to two turns; unused quota transferred to the other turn; original-character clipping",
+  "test_status": "Previously inspected original test set; future comparison is retrospective, not a new untouched test.",
+  "datasets": {
+    "train": {
+      "count": 2846,
+      "truncated": 778,
+      "both_turns_retained": 2846,
+      "sha256": "535431de9998dc72a01e70d4dbf9fe953661d285e7f01e9f6af60469c6ab819f"
+    },
+    "val": {
+      "count": 617,
+      "truncated": 172,
+      "both_turns_retained": 617,
+      "sha256": "6bbd66354273571cef5ba2d2fd9922fe0ff51068c0894a402a13b93a63a168e9"
+    },
+    "test": {
+      "count": 604,
+      "truncated": 151,
+      "both_turns_retained": 604,
+      "sha256": "a5cbb5810e3590d14fe72e8e657ea6c5bb0535f3fbfe55924eb1968be3ea7792"
+    }
+  },
+  "exact_cross_split_overlap": []
+}

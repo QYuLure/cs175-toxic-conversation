@@ -1,0 +1,110 @@
+[
+  {
+    "conversation_id": "427518180.34356.34356",
+    "label": 0,
+    "probability": 0.5374556046681352,
+    "prediction": 1,
+    "outcome": "FP",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] Several attempts have been made to remove this. They have been incorrectly identified as removing a blog. No attempt at discussion has yet been made. So I would welcome anyone to actually discuss the material in question.\n[TURN]\n[SPEAKER_2] First, you are the one wishing to add contentious material, so it's up to you to get consensus, not everyone else to justify to you why your edits are incorrect. Second, you're engaging in an edit war against all consensus. You've reverted this five times with no discussion until now, so complaining about a lack of discussion at"
+  },
+  {
+    "conversation_id": "789678167.1694.1694",
+    "label": 0,
+    "probability": 0.5276628136145433,
+    "prediction": 1,
+    "outcome": "FP",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] This article has serious issues of neutrality as per Neutral point of view. Whole article is written from a fan's point of view and contains statements which are highly disputed like in the lead section, it reads,'' His singing as well as his voice quality is considered as melliflous, soulful and melodious''. It further reads, ''His voice is described as a voice that penetrates the soul''. In career beginning section it is written, ''Bhansali informed him that he is a \"Great singer\" whether he wins the show or not"
+  },
+  {
+    "conversation_id": "740184846.112053.112053",
+    "label": 0,
+    "probability": 0.5265946297428664,
+    "prediction": 1,
+    "outcome": "FP",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] The added section about the supposed \"review\" by Patrick Parkinson was massively misleading. It wasn't a \"review\" in any official capacity: it was a far-right, outspokenly homophobic and transphobic academic (over many years), with longstanding ties to the Australian Christian Lobby, reading something that he didn't like and having a chat to The Australian. At best it warranted a sentence in with the other \"critics\", and it's no more significant than any of the other thirty conservative commentators The Australian has drawn out in their campaign against Safe Schools. Y'"
+  },
+  {
+    "conversation_id": "405855727.22442.22442",
+    "label": 1,
+    "probability": 0.45930362038666167,
+    "prediction": 0,
+    "outcome": "FN",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] ''The following discussion is an archived discussion of a requested move. '''Please do not modify it.''' Subsequent comments should be made in a new section on the talk page. No further edits should be made to this section. '' The result of the move request was: '''no consensus''' (though getting there). () WBX (W-Boiled Extreme) → — There is currently nothing in any of the policies or manuals of style that prohibit the hyphens in the \"W-B-X\" portion of the name"
+  },
+  {
+    "conversation_id": "462850473.18131.18131",
+    "label": 1,
+    "probability": 0.47144713648138553,
+    "prediction": 0,
+    "outcome": "FN",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] ''The following discussion is an archived discussion of the proposal. '''Please do not modify it.''' Subsequent comments should be made in a new section on the talk page. No further edits should be made to this section. '' '''No consensus''' to move. It is clear that there is an edit dispute about what the content should be. That needs to be resolved before a name for the article can really be determined. There is also a question about this being one or two articles. Charles L. Thompson and associates → – Current name appears to be"
+  },
+  {
+    "conversation_id": "841528354.20981.20981",
+    "label": 1,
+    "probability": 0.4768805285071275,
+    "prediction": 0,
+    "outcome": "FN",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] ''The following is a closed discussion of a requested move. '''Please do not modify it.''' Subsequent comments should be made in a new section on the talk page. Editors desiring to contest the closing decision should consider a move review. No further edits should be made to this section. '' The result of the move request was: '''No move.''' Consensus is clear that \"climate change\" should not be moved to \"global warming\". There was not enough discussion on other proposed options for a consensus to emerge. Either way, the article"
+  },
+  {
+    "conversation_id": "151390001.150819.150819",
+    "label": 1,
+    "probability": 0.5396152176445285,
+    "prediction": 1,
+    "outcome": "TP",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] People are readding the POV word terrorist (disallowed by wikipedia, as I've outlined above) with the description \"per talk\" or \"see talk\" - despite the fact these editors have not contributed to the talk page at all! I have repeatedly described how and why, according to wikipedia, IT DOES NOT MATTER how many people say a group/event is terrorist: its against wikipedia policy to use the word in the narrative voice at all. The only responses have been citations of people who describe these attacks as terrorist - completely ignoring the very valid point I've made. Yet"
+  },
+  {
+    "conversation_id": "461877034.54731.54731",
+    "label": 1,
+    "probability": 0.5371994560008934,
+    "prediction": 1,
+    "outcome": "TP",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] I've made all my reasons very clear in the history, namely that saying there are types of claims is WP:obscure and says WP:nothing at all. Noone has brought forth any reason why they should be removed, so I consider the deletion of information without cause to be destructiuve, and as such my edit should be correct until prooven false, because it is clearly prooven correct. My expertise is not in what the Palestininas claim the reason is why this is their land, so I won't put back what was said my another,"
+  },
+  {
+    "conversation_id": "150622347.92828.92828",
+    "label": 1,
+    "probability": 0.5363710385253313,
+    "prediction": 1,
+    "outcome": "TP",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] Your opinion is duly noted, but carries little weight as an anonymous contributor. Also, please sign your posts with ~~~~ to make your posts known.\n[TURN]\n[SPEAKER_2] Bull. Him being anonymous is no less credible than you being signed. The name \"Justinm1978\" has no more weight than no signature at all. You're just another John Doe typing you're ideas just like anyone else. Actually, the first poster's anonymous contribution makes more sense internally, and is more compelling because of the points it makes, than anything I've ever"
+  },
+  {
+    "conversation_id": "401324578.1096.1096",
+    "label": 0,
+    "probability": 0.47255391338318975,
+    "prediction": 0,
+    "outcome": "TN",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] ''The following discussion is an archived discussion of a requested move. '''Please do not modify it.''' Subsequent comments should be made in a new section on the talk page. No further edits should be made to this section. '' The result of the move request was: '''not moved'''. Chelsea Staub → Chelsea Kane — '''Relisted'''. It was announced that Chelsea Staub had changed her professional name to Chelsea Kane. Should this page be moved? — Preceding unsigned comment added by • Relisted"
+  },
+  {
+    "conversation_id": "564041312.258.258",
+    "label": 0,
+    "probability": 0.48164401475984897,
+    "prediction": 0,
+    "outcome": "TN",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] Can the original research banner be removed since the inline tags have been removed? ()\n[TURN]\n[SPEAKER_1] I removed this tag. () Can the unreliable sources tag be removed? No one has indicated which sources in particular might be problematic. ()\n[TURN]\n[SPEAKER_1] I removed the unreliable sources tag since no one responded here or has identified questionable sources. ()"
+  },
+  {
+    "conversation_id": "599363962.34553.34245",
+    "label": 0,
+    "probability": 0.4824640754520915,
+    "prediction": 0,
+    "outcome": "TN",
+    "threshold": 0.5,
+    "text": "[SPEAKER_1] The \"Production\" section can be organized into four parts, coinciding with the chronology of a film's creation (see the Filmmaking article): ''development'': development of the concept and script, as well as the securing of financing and producers ''pre-production'': recruitment of the most important artists (cast and crew) and shooting preparations ''production'' or ''filming'': actual filming – dates and places, important artistic decisions, and noteworthy events (delays, reshoots, financial problems, etc.) ''post-production''"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "python": "3.12.1",
+  "packages": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "script_sha256": "817028d6dca69ef6b669fafb31d1635769bc9dcd7a863d54b24b29deb3bf430c",
+  "test_files_opened": false,
+  "experiments": [
+    "main_prefix_2",
+    "common_prefix_2",
+    "common_prefix_3",
+    "common_prefix_4"
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "main_count": 604,
+  "positive_count": 302,
+  "main": [
+    {
+      "name": "BERT ensemble \u00b7 balanced operating point",
+      "threshold": 0.4700000000000001,
+      "metrics": {
+        "accuracy": 0.5364238410596026,
+        "precision": 0.5381944444444444,
+        "recall": 0.5132450331125827,
+        "f1": 0.5254237288135594,
+        "roc_auc": 0.5476294899346519,
+        "confusion_matrix": [
+          [
+            169,
+            133
+          ],
+          [
+            147,
+            155
+          ]
+        ],
+        "predicted_positive": 288
+      }
+    },
+    {
+      "name": "BERT ensemble \u00b7 F1-selected threshold",
+      "threshold": 0.19,
+      "metrics": {
+        "accuracy": 0.49337748344370863,
+        "precision": 0.4965034965034965,
+        "recall": 0.9403973509933775,
+        "f1": 0.6498855835240275,
+        "roc_auc": 0.5476294899346519,
+        "confusion_matrix": [
+          [
+            14,
+            288
+          ],
+          [
+            18,
+            284
+          ]
+        ],
+        "predicted_positive": 572
+      }
+    },
+    {
+      "name": "BERT ensemble \u00b7 threshold 0.50",
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.5281456953642384,
+        "precision": 0.5320754716981132,
+        "recall": 0.46688741721854304,
+        "f1": 0.4973544973544973,
+        "roc_auc": 0.5476294899346519,
+        "confusion_matrix": [
+          [
+            178,
+            124
+          ],
+          [
+            161,
+            141
+          ]
+        ],
+        "predicted_positive": 265
+      }
+    },
+    {
+      "name": "TF-IDF \u00b7 balanced operating point",
+      "threshold": 0.4900000000000001,
+      "metrics": {
+        "accuracy": 0.5562913907284768,
+        "precision": 0.5410628019323671,
+        "recall": 0.7417218543046358,
+        "f1": 0.6256983240223464,
+        "roc_auc": 0.5675957194859874,
+        "confusion_matrix": [
+          [
+            112,
+            190
+          ],
+          [
+            78,
+            224
+          ]
+        ],
+        "predicted_positive": 414
+      }
+    },
+    {
+      "name": "TF-IDF \u00b7 F1-selected threshold",
+      "threshold": 0.46,
+      "metrics": {
+        "accuracy": 0.49834437086092714,
+        "precision": 0.49917081260364843,
+        "recall": 0.9966887417218543,
+        "f1": 0.6651933701657459,
+        "roc_auc": 0.5675957194859874,
+        "confusion_matrix": [
+          [
+            0,
+            302
+          ],
+          [
+            1,
+            301
+          ]
+        ],
+        "predicted_positive": 603
+      }
+    },
+    {
+      "name": "Always positive",
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.5,
+        "confusion_matrix": [
+          [
+            0,
+            302
+          ],
+          [
+            0,
+            302
+          ]
+        ],
+        "predicted_positive": 604
+      }
+    }
+  ],
+  "seed_results": [
+    {
+      "run": "bert_seed_175",
+      "selected_epoch": 2,
+      "metrics": {
+        "accuracy": 0.554635761589404,
+        "precision": 0.5492537313432836,
+        "recall": 0.609271523178808,
+        "f1": 0.5777080062794349,
+        "roc_auc": 0.5557979913161704,
+        "confusion_matrix": [
+          [
+            151,
+            151
+          ],
+          [
+            118,
+            184
+          ]
+        ],
+        "predicted_positive": 335
+      }
+    },
+    {
+      "run": "bert_seed_176",
+      "selected_epoch": 4,
+      "metrics": {
+        "accuracy": 0.5347682119205298,
+        "precision": 0.5390334572490706,
+        "recall": 0.48013245033112584,
+        "f1": 0.5078809106830122,
+        "roc_auc": 0.5355795798429894,
+        "confusion_matrix": [
+          [
+            178,
+            124
+          ],
+          [
+            157,
+            145
+          ]
+        ],
+        "predicted_positive": 269
+      }
+    },
+    {
+      "run": "bert_seed_177",
+      "selected_epoch": 4,
+      "metrics": {
+        "accuracy": 0.5331125827814569,
+        "precision": 0.5308641975308642,
+        "recall": 0.5695364238410596,
+        "f1": 0.549520766773163,
+        "roc_auc": 0.5529143458620236,
+        "confusion_matrix": [
+          [
+            150,
+            152
+          ],
+          [
+            130,
+            172
+          ]
+        ],
+        "predicted_positive": 324
+      }
+    }
+  ],
+  "confidence_intervals": {
+    "replicates": 1000,
+    "groups": 271,
+    "method": "paired connected-group percentile bootstrap",
+    "bert_auc": [
+      0.5007758654766584,
+      0.5927208642660565
+    ],
+    "baseline_auc": [
+      0.5264243047443116,
+      0.6130078795336661
+    ],
+    "f1_difference": [
+      -0.15216187107436863,
+      -0.050013024379649836
+    ],
+    "auc_difference": [
+      -0.075688161512524,
+      0.030560342368442652
+    ]
+  },
+  "evaluation_status": "Retrospective follow-up on the original test cohort, already inspected during v1; not a new untouched evaluation.",
+  "original_results": [
+    {
+      "name": "BERT \u00b7 selected threshold",
+      "threshold": 0.34,
+      "metrics": {
+        "accuracy": 0.5033112582781457,
+        "precision": 0.5016949152542373,
+        "recall": 0.9801324503311258,
+        "f1": 0.6636771300448431,
+        "roc_auc": 0.5366979518442174,
+        "confusion_matrix": [
+          [
+            8,
+            294
+          ],
+          [
+            6,
+            296
+          ]
+        ],
+        "predicted_positive": 590
+      }
+    },
+    {
+      "name": "BERT \u00b7 threshold 0.50",
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.5132450331125827,
+        "precision": 0.5101522842639594,
+        "recall": 0.6655629139072847,
+        "f1": 0.5775862068965517,
+        "roc_auc": 0.5366979518442174,
+        "confusion_matrix": [
+          [
+            109,
+            193
+          ],
+          [
+            101,
+            201
+          ]
+        ],
+        "predicted_positive": 394
+      }
+    },
+    {
+      "name": "TF-IDF \u00b7 selected threshold",
+      "threshold": 0.44,
+      "metrics": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.5462150782860402,
+        "confusion_matrix": [
+          [
+            0,
+            302
+          ],
+          [
+            0,
+            302
+          ]
+        ],
+        "predicted_positive": 604
+      }
+    },
+    {
+      "name": "TF-IDF \u00b7 threshold 0.50",
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.5066225165562914,
+        "precision": 0.5086206896551724,
+        "recall": 0.39072847682119205,
+        "f1": 0.4419475655430712,
+        "roc_auc": 0.5462150782860402,
+        "confusion_matrix": [
+          [
+            188,
+            114
+          ],
+          [
+            184,
+            118
+          ]
+        ],
+        "predicted_positive": 232
+      }
+    },
+    {
+      "name": "Always positive",
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.5,
+        "confusion_matrix": [
+          [
+            0,
+            302
+          ],
+          [
+            0,
+            302
+          ]
+        ],
+        "predicted_positive": 604
+      }
+    },
+    {
+      "name": "Training majority",
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "confusion_matrix": [
+          [
+            302,
+            0
+          ],
+          [
+            302,
+            0
+          ]
+        ],
+        "predicted_positive": 0
+      }
+    }
+  ],
+  "protocol_sha256": "afb02d63faa878b53923701868247d67eb810747c9f7bf5272d804da68f9fc90"
+}

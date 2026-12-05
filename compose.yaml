@@ -1,0 +1,7 @@
+services:
+  prototype:
+    build: .
+    ports:
+      - "127.0.0.1:8175:8175"
+    volumes:
+      - ./models:/app/models:ro

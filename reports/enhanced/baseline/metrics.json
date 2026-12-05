@@ -1,0 +1,96 @@
+{
+  "experiment": "enhanced_baseline",
+  "features": "word",
+  "selected_C": 0.1,
+  "threshold": 0.46,
+  "deployment_threshold": 0.4900000000000001,
+  "validation_selected_threshold": {
+    "accuracy": 0.4959481361426256,
+    "precision": 0.4959481361426256,
+    "recall": 1.0,
+    "f1": 0.6630552546045504,
+    "roc_auc": 0.5897799634323183,
+    "confusion_matrix": [
+      [
+        0,
+        311
+      ],
+      [
+        0,
+        306
+      ]
+    ],
+    "predicted_positive": 617
+  },
+  "validation_threshold_0_5": {
+    "accuracy": 0.5591572123176661,
+    "precision": 0.5876288659793815,
+    "recall": 0.37254901960784315,
+    "f1": 0.456,
+    "roc_auc": 0.5897799634323183,
+    "confusion_matrix": [
+      [
+        231,
+        80
+      ],
+      [
+        192,
+        114
+      ]
+    ],
+    "predicted_positive": 194
+  },
+  "validation_deployment_threshold": {
+    "accuracy": 0.5591572123176661,
+    "precision": 0.5412621359223301,
+    "recall": 0.7287581699346405,
+    "f1": 0.6211699164345403,
+    "roc_auc": 0.5897799634323183,
+    "confusion_matrix": [
+      [
+        122,
+        189
+      ],
+      [
+        83,
+        223
+      ]
+    ],
+    "predicted_positive": 412
+  },
+  "search": [
+    {
+      "features": "word",
+      "C": 0.1,
+      "validation_auc": 0.5897799634323183
+    },
+    {
+      "features": "word",
+      "C": 1.0,
+      "validation_auc": 0.5807326145892441
+    },
+    {
+      "features": "word",
+      "C": 10.0,
+      "validation_auc": 0.5603892146354792
+    },
+    {
+      "features": "word_char",
+      "C": 0.1,
+      "validation_auc": 0.5731143475611038
+    },
+    {
+      "features": "word_char",
+      "C": 1.0,
+      "validation_auc": 0.5545678078305277
+    },
+    {
+      "features": "word_char",
+      "C": 10.0,
+      "validation_auc": 0.5374818737784504
+    }
+  ],
+  "train_count": 2846,
+  "validation_count": 617,
+  "test_evaluated": false
+}

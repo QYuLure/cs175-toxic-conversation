@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversation Forecast · CS 175</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><div class="brand">Conversation<span> Forecast</span></div><div class="tag">CS 175 · Group 19<br>Final project · local models</div></header>
+<main>
+<div class="eyebrow">Early warning, from the opening words</div>
+<h1>Where might this<br>conversation go next?</h1>
+<p class="intro">Check the first two messages for existing toxic language, then forecast later personal attacks when the opening is suitable for early warning.</p>
+<div class="layout">
+<section class="panel"><h2>The conversation opening</h2><p class="hint">Use messages in chronological order. A separate classifier checks the current text first. If it flags toxicity, the future-attack forecast is withheld because the attack-free opening assumption may not hold.</p>
+<form id="predictForm"><div class="turn"><div class="turn-head"><label for="message1">First message</label><select id="speaker1" aria-label="First message speaker"><option value="A">Speaker A</option><option value="B">Speaker B</option></select></div><textarea id="message1" required maxlength="12000" placeholder="What did the first person say?"></textarea></div>
+<div class="turn"><div class="turn-head"><label for="message2">Second message</label><select id="speaker2" aria-label="Second message speaker"><option value="B">Speaker B</option><option value="A">Speaker A</option></select></div><textarea id="message2" required maxlength="12000" placeholder="How did the conversation continue?"></textarea></div>
+<div class="actions"><button class="primary" id="predict" type="submit">Analyze conversation</button><button type="button" id="clear">Clear</button></div><div id="error" class="error" role="alert"></div></form>
+<div class="examples"><span class="hint">Try an opening:</span><button id="civil">Civil disagreement</button><button id="tense">Tense discussion</button><button id="abusive">Already abusive</button></div><p class="hint" style="margin-top:10px">These examples are illustrative inputs, not labeled evidence.</p>
+</section>
+<section class="panel" aria-live="polite"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><h2>Conversation analysis</h2><span id="status" class="status">Checking model</span></div><div id="results"><div class="empty"><svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M10 14h37v28H25l-12 9V42h-3z" stroke="#81a8b9" stroke-width="2"/><path d="M19 23h20M19 31h14" stroke="#087e83" stroke-width="3" stroke-linecap="round"/></svg><h3>A forecast starts with two messages</h3><p class="hint">Check current toxicity, then compare the future-attack models.<br>The two tasks have separate scores.</p></div></div><div class="note">Scores are uncalibrated model outputs, not accuracy or certainty. Current-text toxicity and future-attack prediction are different tasks. Quotes, sarcasm, and domain differences can cause errors.</div></section>
+</div>
+<section class="panel evaluation"><h2>What the evidence says</h2><span class="eval-label" id="evalLabel">Validation results</span><p class="hint" id="evalNote" style="margin-top:9px">Validation data selects the model and threshold; these are development results.</p><div class="table-wrap"><table><thead><tr><th>Model / operating point</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th><th>ROC-AUC</th></tr></thead><tbody id="metricsBody"></tbody></table></div><p class="hint" style="margin-top:14px">An always-positive predictor can get a high F1 score without distinguishing conversations. Compare ranking quality, false alerts, and missed attacks together.</p>
+<details><summary>Inspect validation examples and errors</summary><p class="hint" style="margin-top:12px">Cases below are selected by extreme baseline scores within each outcome at threshold 0.50. They are illustrative, not representative; labels describe the recorded continuation.</p><div class="case-controls" id="caseControls"></div><div id="caseMeta" class="hint"></div><p id="caseText"></p></details></section>
+<div class="foot"><p>Local inference · English Wikipedia conversations<br>Separate current-text and future-attack models</p><p>Forecasting future attacks, not detecting present toxicity.<br><a href="https://aclanthology.org/P18-1125/" target="_blank" rel="noreferrer">Dataset paper: Zhang et al., 2018</a></p></div>
+</main>
+<script src="/app.js" defer></script>
+</body></html>

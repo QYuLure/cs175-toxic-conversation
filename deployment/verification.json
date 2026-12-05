@@ -1,0 +1,38 @@
+{
+  "environment": "Fresh Python 3.12 venv, minimal requirements, v2 archive only, no original weights or training corpus",
+  "health": "passed",
+  "checks": [
+    {
+      "case": "civil",
+      "forecast_applicable": true,
+      "current_flagged": false,
+      "results": [
+        {
+          "model": "Fine-tuned BERT \u00b7 3-seed ensemble",
+          "score": 0.19901699076096216,
+          "threshold": 0.4700000000000001,
+          "member_scores": [
+            0.29385507106781006,
+            0.0933963730931282,
+            0.20979952812194824
+          ],
+          "prediction": 0
+        },
+        {
+          "model": "Matched TF-IDF baseline",
+          "score": 0.4715999638552658,
+          "threshold": 0.4900000000000001,
+          "prediction": 0
+        }
+      ]
+    },
+    {
+      "case": "abusive",
+      "forecast_applicable": false,
+      "current_flagged": true,
+      "results": []
+    }
+  ],
+  "unit_tests": 22,
+  "docker": "Configuration provided; Docker daemon unavailable, container execution not verified"
+}

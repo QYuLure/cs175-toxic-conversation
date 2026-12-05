@@ -1,0 +1,79 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7605.30it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"seed": 175, "epoch": 1, "batch": 100, "batches": 1423, "loss": 0.7942273411154747, "elapsed_seconds": 29.211059542023577}
+{"seed": 175, "epoch": 1, "batch": 200, "batches": 1423, "loss": 0.743980148434639, "elapsed_seconds": 63.935243875021115}
+{"seed": 175, "epoch": 1, "batch": 300, "batches": 1423, "loss": 0.7261949888865153, "elapsed_seconds": 102.68632566696033}
+{"seed": 175, "epoch": 1, "batch": 400, "batches": 1423, "loss": 0.7218031080067158, "elapsed_seconds": 126.2391799580073}
+{"seed": 175, "epoch": 1, "batch": 500, "batches": 1423, "loss": 0.7180765380859375, "elapsed_seconds": 157.63349383301102}
+{"seed": 175, "epoch": 1, "batch": 600, "batches": 1423, "loss": 0.7142165190974872, "elapsed_seconds": 183.29679162497632}
+{"seed": 175, "epoch": 1, "batch": 700, "batches": 1423, "loss": 0.7106482283558164, "elapsed_seconds": 209.13973900000565}
+{"seed": 175, "epoch": 1, "batch": 800, "batches": 1423, "loss": 0.7090390581637621, "elapsed_seconds": 233.25038387498353}
+{"seed": 175, "epoch": 1, "batch": 900, "batches": 1423, "loss": 0.7074711843993928, "elapsed_seconds": 270.99786858295556}
+{"seed": 175, "epoch": 1, "batch": 1000, "batches": 1423, "loss": 0.707001290500164, "elapsed_seconds": 302.8604951669695}
+{"seed": 175, "epoch": 1, "batch": 1100, "batches": 1423, "loss": 0.705381960272789, "elapsed_seconds": 334.01774083299097}
+{"seed": 175, "epoch": 1, "batch": 1200, "batches": 1423, "loss": 0.7057873771091302, "elapsed_seconds": 361.7272834579926}
+{"seed": 175, "epoch": 1, "batch": 1300, "batches": 1423, "loss": 0.7055136618247398, "elapsed_seconds": 406.74726266693324}
+{"seed": 175, "epoch": 1, "batch": 1400, "batches": 1423, "loss": 0.7044076062100274, "elapsed_seconds": 428.31657158292364}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.88it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.88it/s]
+{"epoch": 1, "loss": 0.7045222516639587, "roc_auc": 0.5615608515646344, "f1": 0.6697142857142857}
+{"seed": 175, "epoch": 2, "batch": 100, "batches": 1423, "loss": 0.6834628710150719, "elapsed_seconds": 474.18330991698895}
+{"seed": 175, "epoch": 2, "batch": 200, "batches": 1423, "loss": 0.6762158299982548, "elapsed_seconds": 509.1823167919647}
+{"seed": 175, "epoch": 2, "batch": 300, "batches": 1423, "loss": 0.6703077375888824, "elapsed_seconds": 532.4996954579838}
+{"seed": 175, "epoch": 2, "batch": 400, "batches": 1423, "loss": 0.6763496768474578, "elapsed_seconds": 560.5903949999483}
+{"seed": 175, "epoch": 2, "batch": 500, "batches": 1423, "loss": 0.6751558901667595, "elapsed_seconds": 582.5125875419471}
+{"seed": 175, "epoch": 2, "batch": 600, "batches": 1423, "loss": 0.6746528183420499, "elapsed_seconds": 610.0985484579578}
+{"seed": 175, "epoch": 2, "batch": 700, "batches": 1423, "loss": 0.6748101397923061, "elapsed_seconds": 634.7649907079758}
+{"seed": 175, "epoch": 2, "batch": 800, "batches": 1423, "loss": 0.6772080317139626, "elapsed_seconds": 657.6054567919346}
+{"seed": 175, "epoch": 2, "batch": 900, "batches": 1423, "loss": 0.6765162736839718, "elapsed_seconds": 679.8324121669866}
+{"seed": 175, "epoch": 2, "batch": 1000, "batches": 1423, "loss": 0.6741398820281028, "elapsed_seconds": 700.6047905419255}
+{"seed": 175, "epoch": 2, "batch": 1100, "batches": 1423, "loss": 0.6722328343716535, "elapsed_seconds": 721.5403312079143}
+{"seed": 175, "epoch": 2, "batch": 1200, "batches": 1423, "loss": 0.6703983298192422, "elapsed_seconds": 749.9610254579457}
+{"seed": 175, "epoch": 2, "batch": 1300, "batches": 1423, "loss": 0.6705709856519332, "elapsed_seconds": 814.7925504579907}
+{"seed": 175, "epoch": 2, "batch": 1400, "batches": 1423, "loss": 0.6724428550047534, "elapsed_seconds": 854.0801065829583}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.84it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.82it/s]
+{"epoch": 2, "loss": 0.6719993225135856, "roc_auc": 0.5999936952272871, "f1": 0.6644808743169399}
+{"seed": 175, "epoch": 3, "batch": 100, "batches": 1423, "loss": 0.6093377736210823, "elapsed_seconds": 908.5633912079502}
+{"seed": 175, "epoch": 3, "batch": 200, "batches": 1423, "loss": 0.591351642459631, "elapsed_seconds": 947.3182722919155}
+{"seed": 175, "epoch": 3, "batch": 300, "batches": 1423, "loss": 0.5809569588303566, "elapsed_seconds": 979.5749116250081}
+{"seed": 175, "epoch": 3, "batch": 400, "batches": 1423, "loss": 0.5742335430532693, "elapsed_seconds": 1006.8443172499537}
+{"seed": 175, "epoch": 3, "batch": 500, "batches": 1423, "loss": 0.5699050339460373, "elapsed_seconds": 1042.3638709579827}
+{"seed": 175, "epoch": 3, "batch": 600, "batches": 1423, "loss": 0.5705847091476123, "elapsed_seconds": 1085.6799475000007}
+{"seed": 175, "epoch": 3, "batch": 700, "batches": 1423, "loss": 0.5714107791227954, "elapsed_seconds": 1135.8626500829123}
+{"seed": 175, "epoch": 3, "batch": 800, "batches": 1423, "loss": 0.5638742370158434, "elapsed_seconds": 1170.099449499976}
+{"seed": 175, "epoch": 3, "batch": 900, "batches": 1423, "loss": 0.5645625865128305, "elapsed_seconds": 1194.2470901249908}
+{"seed": 175, "epoch": 3, "batch": 1000, "batches": 1423, "loss": 0.5652203845232725, "elapsed_seconds": 1217.9421759999823}
+{"seed": 175, "epoch": 3, "batch": 1100, "batches": 1423, "loss": 0.5687869607453997, "elapsed_seconds": 1243.3561586249853}
+{"seed": 175, "epoch": 3, "batch": 1200, "batches": 1423, "loss": 0.5692794346933564, "elapsed_seconds": 1267.6498889169889}
+{"seed": 175, "epoch": 3, "batch": 1300, "batches": 1423, "loss": 0.570689155963751, "elapsed_seconds": 1294.019786000019}
+{"seed": 175, "epoch": 3, "batch": 1400, "batches": 1423, "loss": 0.5692824351734349, "elapsed_seconds": 1315.8204919169657}
+{"epoch": 3, "loss": 0.5674498575992846, "roc_auc": 0.5875522770737448, "f1": 0.6714628297362111}
+{"seed": 175, "epoch": 4, "batch": 100, "batches": 1423, "loss": 0.5239538200199604, "elapsed_seconds": 1359.561959750019}
+{"seed": 175, "epoch": 4, "batch": 200, "batches": 1423, "loss": 0.49040935151278975, "elapsed_seconds": 1381.5966027500108}
+{"seed": 175, "epoch": 4, "batch": 300, "batches": 1423, "loss": 0.47921121830741564, "elapsed_seconds": 1403.7236962919123}
+{"seed": 175, "epoch": 4, "batch": 400, "batches": 1423, "loss": 0.4623457206040621, "elapsed_seconds": 1431.2930161249824}
+{"seed": 175, "epoch": 4, "batch": 500, "batches": 1423, "loss": 0.45667913535237314, "elapsed_seconds": 1458.0162363749696}
+{"seed": 175, "epoch": 4, "batch": 600, "batches": 1423, "loss": 0.44709790462007126, "elapsed_seconds": 1480.9858666670043}
+{"seed": 175, "epoch": 4, "batch": 700, "batches": 1423, "loss": 0.4457131333755595, "elapsed_seconds": 1503.2254590829834}
+{"seed": 175, "epoch": 4, "batch": 800, "batches": 1423, "loss": 0.4445876076910645, "elapsed_seconds": 1526.5407629170222}
+{"seed": 175, "epoch": 4, "batch": 900, "batches": 1423, "loss": 0.4404101604802741, "elapsed_seconds": 1549.9698623749427}
+{"seed": 175, "epoch": 4, "batch": 1000, "batches": 1423, "loss": 0.43045156774669885, "elapsed_seconds": 1573.0705275419168}
+{"seed": 175, "epoch": 4, "batch": 1100, "batches": 1423, "loss": 0.42845732069150966, "elapsed_seconds": 1595.7053163329838}
+{"seed": 175, "epoch": 4, "batch": 1200, "batches": 1423, "loss": 0.42501330396781367, "elapsed_seconds": 1618.900969667011}
+{"seed": 175, "epoch": 4, "batch": 1300, "batches": 1423, "loss": 0.4245078174597942, "elapsed_seconds": 1643.5988179169362}
+{"seed": 175, "epoch": 4, "batch": 1400, "batches": 1423, "loss": 0.42774953488792694, "elapsed_seconds": 1667.0214372499613}
+{"epoch": 4, "loss": 0.4273588072799162, "roc_auc": 0.5925330475169703, "f1": 0.6698113207547169}

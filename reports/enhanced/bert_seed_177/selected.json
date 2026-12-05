@@ -1,0 +1,80 @@
+{
+  "experiment": "bert_seed_177",
+  "seed": 177,
+  "selected_epoch": 4,
+  "learning_rate": 2e-05,
+  "max_epochs": 4,
+  "threshold": 0.18,
+  "deployment_threshold": 0.39000000000000007,
+  "deployment_threshold_rule": "maximum validation balanced accuracy; ties nearest 0.5 then higher",
+  "train_count": 2846,
+  "validation_count": 617,
+  "max_tokens": 256,
+  "input_policy": "turn-balanced original text",
+  "validation_selected_threshold": {
+    "accuracy": 0.539708265802269,
+    "precision": 0.5195035460992907,
+    "recall": 0.9575163398692811,
+    "f1": 0.6735632183908046,
+    "roc_auc": 0.6068658974843957,
+    "confusion_matrix": [
+      [
+        40,
+        271
+      ],
+      [
+        13,
+        293
+      ]
+    ],
+    "predicted_positive": 564
+  },
+  "validation_threshold_0_5": {
+    "accuracy": 0.5688816855753647,
+    "precision": 0.5806451612903226,
+    "recall": 0.47058823529411764,
+    "f1": 0.51985559566787,
+    "roc_auc": 0.6068658974843957,
+    "confusion_matrix": [
+      [
+        207,
+        104
+      ],
+      [
+        162,
+        144
+      ]
+    ],
+    "predicted_positive": 248
+  },
+  "validation_deployment_threshold": {
+    "accuracy": 0.5915721231766613,
+    "precision": 0.584375,
+    "recall": 0.6111111111111112,
+    "f1": 0.597444089456869,
+    "roc_auc": 0.6068658974843957,
+    "confusion_matrix": [
+      [
+        178,
+        133
+      ],
+      [
+        119,
+        187
+      ]
+    ],
+    "predicted_positive": 320
+  },
+  "source": {
+    "model": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  "input_hashes": {
+    "train": "535431de9998dc72a01e70d4dbf9fe953661d285e7f01e9f6af60469c6ab819f",
+    "val": "6bbd66354273571cef5ba2d2fd9922fe0ff51068c0894a402a13b93a63a168e9"
+  },
+  "device": "mps",
+  "batch_size": 2,
+  "gradient_accumulation": 8,
+  "test_evaluated": false
+}

@@ -1,0 +1,50 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7510.25it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"run": "bert_seed_175_lr_1e-05", "device": "mps", "train": 2846, "val": 617, "max_tokens": 128}
+epoch=1 batch=100/1423 loss=0.7818 elapsed=14s
+epoch=1 batch=200/1423 loss=0.7420 elapsed=27s
+epoch=1 batch=300/1423 loss=0.7300 elapsed=41s
+epoch=1 batch=400/1423 loss=0.7242 elapsed=54s
+epoch=1 batch=500/1423 loss=0.7194 elapsed=67s
+epoch=1 batch=600/1423 loss=0.7146 elapsed=84s
+epoch=1 batch=700/1423 loss=0.7112 elapsed=98s
+epoch=1 batch=800/1423 loss=0.7093 elapsed=112s
+epoch=1 batch=900/1423 loss=0.7072 elapsed=126s
+epoch=1 batch=1000/1423 loss=0.7046 elapsed=139s
+epoch=1 batch=1100/1423 loss=0.7041 elapsed=154s
+epoch=1 batch=1200/1423 loss=0.7036 elapsed=168s
+epoch=1 batch=1300/1423 loss=0.7041 elapsed=183s
+epoch=1 batch=1400/1423 loss=0.7029 elapsed=197s
+{"epoch": 1, "loss": 0.7026647995222812, "threshold": 0.41, "accuracy": 0.5072933549432739, "precision": 0.5016611295681063, "recall": 0.9869281045751634, "f1": 0.6651982378854625, "roc_auc": 0.5439652817182608, "confusion_matrix": [[11, 300], [4, 302]], "predicted_positive": 602}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]
+epoch=2 batch=100/1423 loss=0.6776 elapsed=236s
+epoch=2 batch=200/1423 loss=0.6794 elapsed=256s
+epoch=2 batch=300/1423 loss=0.6774 elapsed=272s
+epoch=2 batch=400/1423 loss=0.6798 elapsed=287s
+epoch=2 batch=500/1423 loss=0.6804 elapsed=305s
+epoch=2 batch=600/1423 loss=0.6798 elapsed=320s
+epoch=2 batch=700/1423 loss=0.6804 elapsed=338s
+epoch=2 batch=800/1423 loss=0.6793 elapsed=354s
+epoch=2 batch=900/1423 loss=0.6778 elapsed=376s
+epoch=2 batch=1000/1423 loss=0.6764 elapsed=400s
+epoch=2 batch=1100/1423 loss=0.6764 elapsed=425s
+epoch=2 batch=1200/1423 loss=0.6753 elapsed=446s
+epoch=2 batch=1300/1423 loss=0.6744 elapsed=466s
+epoch=2 batch=1400/1423 loss=0.6767 elapsed=483s
+{"epoch": 2, "loss": 0.6774994631678138, "threshold": 0.36, "accuracy": 0.49756888168557534, "precision": 0.4967532467532468, "recall": 1.0, "f1": 0.6637744034707158, "roc_auc": 0.548830464661749, "confusion_matrix": [[1, 310], [0, 306]], "predicted_positive": 616}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.37s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.37s/it]

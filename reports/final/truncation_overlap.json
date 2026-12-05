@@ -1,0 +1,18 @@
+{
+  "method": "case-insensitive exact retained-text comparison across partitions; no model predictions examined",
+  "cross_split_duplicates": [
+    {
+      "dataset": "prefix_2",
+      "rows": [
+        {
+          "split": "train",
+          "id": "575697309.2726.2726"
+        },
+        {
+          "split": "val",
+          "id": "767556183.1101.1101"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "experiment": "bert_seed_175_lr_2e-05",
+  "seed": 175,
+  "learning_rate": 2e-05,
+  "selected_epoch": 2,
+  "threshold": 0.34,
+  "train_count": 2846,
+  "validation_count": 617,
+  "validation_selected_threshold": {
+    "accuracy": 0.5072933549432739,
+    "precision": 0.5016556291390728,
+    "recall": 0.9901960784313726,
+    "f1": 0.6659340659340659,
+    "roc_auc": 0.5689952293886472,
+    "confusion_matrix": [
+      [
+        10,
+        301
+      ],
+      [
+        3,
+        303
+      ]
+    ],
+    "predicted_positive": 604
+  },
+  "validation_threshold_0_5": {
+    "accuracy": 0.5526742301458671,
+    "precision": 0.5367647058823529,
+    "recall": 0.7156862745098039,
+    "f1": 0.6134453781512605,
+    "roc_auc": 0.5689952293886472,
+    "confusion_matrix": [
+      [
+        122,
+        189
+      ],
+      [
+        87,
+        219
+      ]
+    ],
+    "predicted_positive": 408
+  },
+  "source": {
+    "model": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  "max_tokens": 128,
+  "device": "mps",
+  "micro_batch_size": 2,
+  "gradient_accumulation": 8,
+  "weight_decay": 0.01,
+  "max_epochs": 2,
+  "test_evaluated": false
+}

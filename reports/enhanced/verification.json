@@ -1,0 +1,151 @@
+{
+  "offline_model_loads": [
+    {
+      "model": "bert_seed_175",
+      "weight_bytes": 437958624,
+      "selected_epoch": 2,
+      "epochs_run": 4,
+      "civil_forecast_score": 0.29385507106781006,
+      "load_and_infer_seconds": 1.4837826669681817
+    },
+    {
+      "model": "bert_seed_176",
+      "weight_bytes": 437958624,
+      "selected_epoch": 4,
+      "epochs_run": 4,
+      "civil_forecast_score": 0.0933963730931282,
+      "load_and_infer_seconds": 0.07535345805808902
+    },
+    {
+      "model": "bert_seed_177",
+      "weight_bytes": 437958624,
+      "selected_epoch": 4,
+      "epochs_run": 4,
+      "civil_forecast_score": 0.20979952812194824,
+      "load_and_infer_seconds": 0.07362316700164229
+    }
+  ],
+  "current_toxicity_cases": [
+    {
+      "case": "civil",
+      "model": "unitary/toxic-bert",
+      "threshold": 0.5,
+      "flagged": false,
+      "messages": [
+        {
+          "message": 1,
+          "scores": {
+            "toxic": 0.0005859893863089383,
+            "severe_toxic": 0.00012613987200893462,
+            "obscene": 0.0001778392179403454,
+            "threat": 0.0001266458275495097,
+            "insult": 0.00017708285304252058,
+            "identity_hate": 0.00014310299593489617
+          },
+          "flagged_labels": [],
+          "flagged": false,
+          "windows_scanned": 1
+        },
+        {
+          "message": 2,
+          "scores": {
+            "toxic": 0.0005465795984491706,
+            "severe_toxic": 0.00013303509331308305,
+            "obscene": 0.00018147865193895996,
+            "threat": 0.00014069353346712887,
+            "insult": 0.0001798490557121113,
+            "identity_hate": 0.00014525727601721883
+          },
+          "flagged_labels": [],
+          "flagged": false,
+          "windows_scanned": 1
+        }
+      ],
+      "note": "Pretrained current-text classifier, not the future-attack model. Maximum score over overlapping windows; uncalibrated and may flag quotes or profanity without a personal attack."
+    },
+    {
+      "case": "user_abusive_example",
+      "model": "unitary/toxic-bert",
+      "threshold": 0.5,
+      "flagged": true,
+      "messages": [
+        {
+          "message": 1,
+          "scores": {
+            "toxic": 0.0005859893863089383,
+            "severe_toxic": 0.0001261397555936128,
+            "obscene": 0.0001778392179403454,
+            "threat": 0.0001266458275495097,
+            "insult": 0.00017708285304252058,
+            "identity_hate": 0.00014310299593489617
+          },
+          "flagged_labels": [],
+          "flagged": false,
+          "windows_scanned": 1
+        },
+        {
+          "message": 2,
+          "scores": {
+            "toxic": 0.9976471066474915,
+            "severe_toxic": 0.2776084840297699,
+            "obscene": 0.9782876372337341,
+            "threat": 0.003088250057771802,
+            "insult": 0.9703840613365173,
+            "identity_hate": 0.026302557438611984
+          },
+          "flagged_labels": [
+            "toxic",
+            "obscene",
+            "insult"
+          ],
+          "flagged": true,
+          "windows_scanned": 1
+        }
+      ],
+      "note": "Pretrained current-text classifier, not the future-attack model. Maximum score over overlapping windows; uncalibrated and may flag quotes or profanity without a personal attack."
+    },
+    {
+      "case": "abuse_after_long_prefix",
+      "model": "unitary/toxic-bert",
+      "threshold": 0.5,
+      "flagged": true,
+      "messages": [
+        {
+          "message": 1,
+          "scores": {
+            "toxic": 0.0005859893863089383,
+            "severe_toxic": 0.0001261397555936128,
+            "obscene": 0.0001778392179403454,
+            "threat": 0.0001266458275495097,
+            "insult": 0.00017708285304252058,
+            "identity_hate": 0.00014310299593489617
+          },
+          "flagged_labels": [],
+          "flagged": false,
+          "windows_scanned": 1
+        },
+        {
+          "message": 2,
+          "scores": {
+            "toxic": 0.956465482711792,
+            "severe_toxic": 0.027766671031713486,
+            "obscene": 0.8456969261169434,
+            "threat": 0.0011391150765120983,
+            "insult": 0.8103187680244446,
+            "identity_hate": 0.007347568869590759
+          },
+          "flagged_labels": [
+            "toxic",
+            "obscene",
+            "insult"
+          ],
+          "flagged": true,
+          "windows_scanned": 6
+        }
+      ],
+      "note": "Pretrained current-text classifier, not the future-attack model. Maximum score over overlapping windows; uncalibrated and may flag quotes or profanity without a personal attack."
+    }
+  ],
+  "qualification": "Three illustrative regression cases, not independent accuracy estimates. The detector is a third-party pretrained model.",
+  "all_enhanced_training_complete": true
+}
