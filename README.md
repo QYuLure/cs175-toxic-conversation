@@ -23,7 +23,7 @@ python scripts/download_models.py --archive /path/to/cs175-models-v2.zip
 python scripts/app.py
 ```
 
-Open **http://127.0.0.1:8175**. No retraining or paid API required. This private repository requires collaborator access for both cloning and downloads.
+Open **http://127.0.0.1:8175**. No retraining or paid API required. The repository and model downloads are public.
 
 ## Docker (optional)
 

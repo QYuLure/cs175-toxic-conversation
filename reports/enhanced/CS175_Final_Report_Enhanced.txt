@@ -150,6 +150,10 @@ The final system is an operational research prototype with complete trained fore
 
 [6] scikit-learn TF-IDF, logistic regression and metrics: https://scikit-learn.org/stable/ . NumPy, SciPy, Matplotlib, joblib, safetensors and ReportLab support computation, persistence and report generation. Versions: requirements-enhanced-lock.txt.
 
+Project repository: https://github.com/QYuLure/cs175-toxic-conversation
+
+Trained model downloads: https://github.com/QYuLure/cs175-toxic-conversation/releases/tag/models-v2
+
 Saved artifact | Purpose
 
 models/enhanced/bert_seed_175, 176, 177 | Three complete locally fine-tuned checkpoints and tokenizers
