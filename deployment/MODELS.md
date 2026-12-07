@@ -18,4 +18,4 @@ Retrospective test ROC-AUC: BERT 0.5476, TF-IDF 0.5676. The original test set wa
 - [unitary/toxic-bert](https://huggingface.co/unitary/toxic-bert), Apache-2.0, revision `4d6c22e74ba2fdd26bc4f7238f50766b045a0d94`. Its original model card and source metadata are included with the weights.
 - [CGA-WIKI](https://convokit.cornell.edu/documentation/awry.html). The corpus is downloaded separately; observe its terms and citations.
 
-See `APACHE-2.0.txt` for the pretrained-weight license. Project fine-tuning and packaging modifications are documented here; no endorsement by the original authors is implied. OpenAI Codex assisted implementation, experiments and documentation.
+See `APACHE-2.0.txt` for the pretrained-weight license. Project fine-tuning and packaging modifications are documented here; no endorsement by the original authors is implied. Contribution details are recorded in the final report.
